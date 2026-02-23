@@ -1,0 +1,20 @@
+# Dependencies and build
+node_modules
+.pnp
+.pnp.*
+.yarn
+.next
+out
+build
+
+# Generated / lockfiles
+*.tsbuildinfo
+next-env.d.ts
+yarn.lock
+.pnp.cjs
+.pnp.loader.mjs
+
+# Misc
+.DS_Store
+coverage
+.vercel
